@@ -45,9 +45,6 @@
         "dependsOn": [
           "build"
         ],
-        "readyWhen": {
-          "signal": true
-        },
         "options": {
           "buildTarget": "@project/api-gateway:build",
           "runBuildTargetDependencies": false

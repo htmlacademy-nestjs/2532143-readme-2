@@ -45,9 +45,6 @@
         "dependsOn": [
           "build"
         ],
-        "readyWhen": {
-          "signal": true
-        },
         "options": {
           "buildTarget": "@project/blog:build",
           "runBuildTargetDependencies": false

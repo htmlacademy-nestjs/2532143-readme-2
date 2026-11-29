@@ -45,9 +45,6 @@
         "dependsOn": [
           "build"
         ],
-        "readyWhen": {
-          "signal": true
-        },
         "options": {
           "buildTarget": "@project/feed:build",
           "runBuildTargetDependencies": false
