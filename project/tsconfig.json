@@ -17,6 +17,15 @@
     },
     {
       "path": "./apps/feed"
+    },
+    {
+      "path": "./shared/app/types"
+    },
+    {
+      "path": "./shared/helpers"
+    },
+    {
+      "path": "./shared/core"
     }
   ]
 }

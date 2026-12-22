@@ -28,5 +28,16 @@
     "eslint.config.js",
     "eslint.config.cjs",
     "eslint.config.mjs"
+  ],
+  "references": [
+    {
+      "path": "../../shared/helpers/tsconfig.lib.json"
+    },
+    {
+      "path": "../../shared/app/types/tsconfig.lib.json"
+    },
+    {
+      "path": "../../shared/core/tsconfig.lib.json"
+    }
   ]
 }

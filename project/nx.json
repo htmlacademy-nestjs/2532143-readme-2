@@ -75,6 +75,11 @@
         },
         "dependsOn": ["@project/account:build", "@project/account:serve"]
       }
-    ]
+    ],
+    "@nx/js:tsc": {
+      "cache": true,
+      "dependsOn": ["^build"],
+      "inputs": ["production", "^production"]
+    }
   }
 }
